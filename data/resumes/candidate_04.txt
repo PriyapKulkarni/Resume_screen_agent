@@ -1,0 +1,16 @@
+Name: Sneha Patil
+
+Professional Summary:
+Software developer with experience in web application development.
+
+Education:
+Bachelor of Computer Applications
+
+Experience:
+1 year of experience in software development.
+
+Skills:
+HTML, CSS, JavaScript, React, Git, GitHub, REST API
+
+Experience Details:
+Developed software applications and worked with teams on application development, debugging, testing and version control.

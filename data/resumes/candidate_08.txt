@@ -1,0 +1,16 @@
+Name: Meera Joshi
+
+Professional Summary:
+Software developer with experience in web application development.
+
+Education:
+Bachelor of Computer Applications
+
+Experience:
+0.5 years of experience in software development.
+
+Skills:
+Python, HTML, CSS, JavaScript, React, SQL, MySQL, Git
+
+Experience Details:
+Developed software applications and worked with teams on application development, debugging, testing and version control.

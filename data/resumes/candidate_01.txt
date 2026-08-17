@@ -1,0 +1,16 @@
+Name: Aarav Sharma
+
+Professional Summary:
+Software developer with experience in web application development.
+
+Education:
+Bachelor of Technology in Computer Science Engineering
+
+Experience:
+2 years of experience in software development.
+
+Skills:
+Python, JavaScript, HTML, CSS, React, REST API, SQL, MySQL, Git, GitHub, AWS, Docker, Java, Node.js
+
+Experience Details:
+Developed software applications and worked with teams on application development, debugging, testing and version control.

@@ -1,0 +1,16 @@
+Name: Neha Desai
+
+Professional Summary:
+Software developer with experience in web application development.
+
+Education:
+Master of Computer Applications
+
+Experience:
+2 years of experience in software development.
+
+Skills:
+Python, JavaScript, HTML, CSS, React, REST API, SQL, MySQL, Git, GitHub, AWS, Docker
+
+Experience Details:
+Developed software applications and worked with teams on application development, debugging, testing and version control.

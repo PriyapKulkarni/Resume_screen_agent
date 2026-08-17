@@ -1,0 +1,16 @@
+Name: Rahul Verma
+
+Professional Summary:
+Software developer with experience in web application development.
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Experience:
+3 years of experience in software development.
+
+Skills:
+Java, Spring Boot, SQL, MySQL, Git, GitHub, REST API, Docker, AWS
+
+Experience Details:
+Developed software applications and worked with teams on application development, debugging, testing and version control.

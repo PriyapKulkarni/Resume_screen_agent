@@ -1,0 +1,25 @@
+Job Title: Python Full Stack Developer
+
+We are looking for a Python Full Stack Developer to join our software development team.
+
+Responsibilities:
+- Develop web applications using Python.
+- Build REST APIs and backend services.
+- Develop frontend interfaces using HTML, CSS and JavaScript.
+- Work with React.
+- Work with MySQL and relational databases.
+- Use Git and GitHub.
+- Work in Agile teams.
+- Deploy applications using AWS and Docker.
+
+Required Skills:
+Python, JavaScript, HTML, CSS, React, REST API, SQL, MySQL, Git, GitHub.
+
+Preferred Skills:
+AWS, Docker, Java, Node.js, Machine Learning.
+
+Education:
+Bachelor's or Master's degree in Computer Science, Computer Applications, Information Technology, or related engineering field.
+
+Experience:
+0-2 years of software development experience.

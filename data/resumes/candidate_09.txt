@@ -1,0 +1,16 @@
+Name: Karan Shah
+
+Professional Summary:
+Software developer with experience in web application development.
+
+Education:
+Bachelor of Technology in Computer Science
+
+Experience:
+2 years of experience in software development.
+
+Skills:
+Java, Spring Boot, REST API, MySQL, SQL, Git, GitHub, Docker, Kubernetes
+
+Experience Details:
+Developed software applications and worked with teams on application development, debugging, testing and version control.

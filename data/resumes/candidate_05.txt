@@ -1,0 +1,16 @@
+Name: Vikram Rao
+
+Professional Summary:
+Software developer with experience in web application development.
+
+Education:
+Master of Computer Applications
+
+Experience:
+1 year of experience in software development.
+
+Skills:
+Python, SQL, MySQL, Pandas, NumPy, Machine Learning, Data Science, Git, GitHub, HTML, CSS
+
+Experience Details:
+Developed software applications and worked with teams on application development, debugging, testing and version control.
